@@ -251,8 +251,3 @@ https://amazon-account-update.club/login    phishing    phishing    78%
 https://secure.paypa1.com/signin            phishing    phishing    72%
 ```
 
----
-
-## 📄 License
-
-MIT License — Free for academic and personal use.
